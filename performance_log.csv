@@ -1,124 +1,124 @@
 Date,Mode,Rank,Priority,Stock,Signal,Conviction,Entry,Stop,Target,RR,Current Price,Stop Away,Target Away,Status,First Hit,Hit Date,Result,R,Days,Notes
-2026-12-10,Swing,1,Highest Priority,BEL,BUY,94,422.84,401.03,466.47,2.0,419.3,+₹18.27 / +4.36%,+₹47.17 / +11.25%,Pending Trigger,,,,,0,Top 3 Swing scanner pick
-2026-12-10,Swing,2,Highest Priority,CIPLA,BUY,94,1510.41,1425.71,1679.82,2.0,1492.0,+₹66.29 / +4.44%,+₹187.82 / +12.59%,Pending Trigger,,,,,0,Top 3 Swing scanner pick
-2026-12-10,Swing,3,Highest Priority,ABB,BUY,92,7521.01,6969.46,8624.11,2.0,7419.0,+₹449.54 / +6.06%,+₹1205.11 / +16.24%,Pending Trigger,,,,,0,Top 3 Swing scanner pick
-2026-12-10,Intraday,1,Highest Priority,CHOLAFIN,BUY,94,1770.53,1749.66,1812.29,2.0,1767.0,+₹17.34 / +0.98%,+₹45.29 / +2.56%,Active After Trigger,,,,,0,Top 3 Intraday scanner pick
-2026-12-10,Intraday,2,Highest Priority,TVSMOTOR,SELL,94,4309.06,4375.64,4175.91,2.0,4325.0,+₹50.64 / +1.17%,+₹149.09 / +3.45%,Active After Trigger,,,,,0,Top 3 Intraday scanner pick
-2026-12-10,Swing,1,Highest Priority,ICICIBANK,BUY,94,1684.96,1580.05,1894.79,2.0,1660.0,+₹79.95 / +4.82%,+₹234.79 / +14.14%,Pending Trigger,,,,,0,Top 3 Swing scanner pick
-2026-12-10,Swing,2,Highest Priority,MARICO,BUY,94,952.4,913.13,1030.95,2.0,938.5,+₹25.37 / +2.70%,+₹92.45 / +9.85%,Pending Trigger,,,,,0,Top 3 Swing scanner pick
-2026-12-10,Swing,3,Highest Priority,TATACONSUM,BUY,94,1167.63,1104.72,1293.46,2.0,1132.0,+₹27.28 / +2.41%,+₹161.46 / +14.26%,Pending Trigger,,,,,0,Top 3 Swing scanner pick
-2026-12-10,Intraday,1,Highest Priority,LICHSGFIN,SELL,94,586.52,599.26,561.05,2.0,575.9,+₹23.36 / +4.06%,+₹14.85 / +2.58%,Active After Trigger,,,,,0,Top 3 Intraday scanner pick
-2026-12-10,Intraday,2,Highest Priority,MOTHERSON,BUY,94,169.78,168.67,172.0,2.0,165.0,-₹3.67 / -2.22%,+₹7.00 / +4.24%,Ambiguous Entry Candle,Entry/exit same candle,2026-12-10,Ambiguous,,0,Top 3 Intraday scanner pick
-2026-12-09,Swing,1,Highest Priority,MOTHERSON,BUY,94,171.84,160.28,194.97,2.0,165.0,+₹4.72 / +2.86%,+₹29.97 / +18.16%,Active After Trigger,,,,,1,Top 3 Swing scanner pick
-2026-12-09,Swing,1,Highest Priority,COALINDIA,SELL,94,387.37,398.12,365.88,2.0,385.9,+₹12.22 / +3.17%,+₹20.02 / +5.19%,Active After Trigger,,,,,1,Top 3 Swing scanner pick
-2026-12-09,Swing,2,Highest Priority,DIXON,BUY,94,13516.98,12520.06,15510.82,2.0,12550.0,+₹29.94 / +0.24%,+₹2960.82 / +23.59%,Active After Trigger,,,,,1,Top 3 Swing scanner pick
-2026-12-09,Swing,3,Highest Priority,KOTAKBANK,BUY,92,530.06,498.27,593.64,2.0,510.0,+₹11.73 / +2.30%,+₹83.64 / +16.40%,Pending Trigger,,,,,1,Top 3 Swing scanner pick
-2026-12-09,Intraday,1,Highest Priority,HCLTECH,BUY,94,1557.11,1537.43,1596.46,2.0,1565.6,+₹28.17 / +1.80%,+₹30.86 / +1.97%,Target Hit First,Target,2026-12-09,Win,2.0,1,Top 3 Intraday scanner pick
-2026-12-09,Intraday,2,Highest Priority,POLYCAB,BUY,94,7625.22,7551.69,7772.27,2.0,7450.0,-₹101.69 / -1.36%,+₹322.27 / +4.33%,Stop Hit First,Stop,2026-12-09,Loss,-1,1,Top 3 Intraday scanner pick
-2026-12-09,Intraday,3,Highest Priority,TECHM,BUY,94,959.92,950.87,978.01,2.0,949.55,-₹1.32 / -0.14%,+₹28.46 / +3.00%,Ambiguous Entry Candle,Entry/exit same candle,2026-12-09,Ambiguous,,1,Top 3 Intraday scanner pick
-2026-12-08,Swing,1,Highest Priority,AUBANK,SELL,94,957.18,1025.58,820.38,2.0,951.0,+₹74.58 / +7.84%,+₹130.62 / +13.74%,Active After Trigger,,,,,2,Top 3 Swing scanner pick
-2026-12-08,Swing,2,Highest Priority,BPCL,SELL,94,293.91,313.36,255.02,2.0,295.8,+₹17.56 / +5.94%,+₹40.78 / +13.79%,Pending Trigger,,,,,2,Top 3 Swing scanner pick
-2026-12-08,Swing,3,Highest Priority,COALINDIA,SELL,94,388.47,398.05,369.31,2.0,385.9,+₹12.15 / +3.15%,+₹16.59 / +4.30%,Active After Trigger,,,,,2,Top 3 Swing scanner pick
-2026-12-08,Intraday,1,Highest Priority,HCLTECH,BUY,94,1557.11,1537.43,1596.46,2.0,1565.6,+₹28.17 / +1.80%,+₹30.86 / +1.97%,Target Hit First,Target,2026-12-09,Win,2.0,2,Top 3 Intraday scanner pick
-2026-12-08,Intraday,2,Highest Priority,POLYCAB,BUY,94,7625.22,7551.69,7772.27,2.0,7450.0,-₹101.69 / -1.36%,+₹322.27 / +4.33%,Stop Hit First,Stop,2026-12-09,Loss,-1,2,Top 3 Intraday scanner pick
-2026-12-08,Intraday,3,Highest Priority,TECHM,BUY,94,959.92,950.87,978.01,2.0,949.55,-₹1.32 / -0.14%,+₹28.46 / +3.00%,Ambiguous Entry Candle,Entry/exit same candle,2026-12-09,Ambiguous,,2,Top 3 Intraday scanner pick
-2026-12-08,Swing,1,Highest Priority,ABCAPITAL,BUY,94,422.69,400.02,468.04,2.0,409.3,+₹9.28 / +2.27%,+₹58.74 / +14.35%,Pending Trigger,,,,,2,Top 3 Swing scanner pick
-2026-12-08,Swing,2,Highest Priority,AUROPHARMA,BUY,94,1906.41,1777.36,2164.49,2.0,1865.3,+₹87.94 / +4.71%,+₹299.19 / +16.04%,Active After Trigger,,,,,2,Top 3 Swing scanner pick
-2026-12-08,Swing,3,Highest Priority,AXISBANK,BUY,94,1465.63,1364.13,1668.62,2.0,1424.0,+₹59.87 / +4.20%,+₹244.62 / +17.18%,Pending Trigger,,,,,2,Top 3 Swing scanner pick
-2026-12-08,Intraday,1,Highest Priority,DIXON,BUY,94,13496.94,13220.98,14048.86,2.0,12575.0,-₹645.98 / -5.14%,+₹1473.86 / +11.72%,Stop Hit First,Stop,2026-12-09,Loss,-1,2,Top 3 Intraday scanner pick
-2026-12-08,Intraday,2,Highest Priority,HCLTECH,BUY,94,1517.63,1502.54,1547.8,2.0,1565.6,+₹63.06 / +4.03%,-₹17.80 / -1.14%,Target Hit First,Target,2026-12-08,Win,2.0,2,Top 3 Intraday scanner pick
-2026-12-08,Intraday,3,Highest Priority,OFSS,BUY,94,9759.48,9691.38,9895.68,2.0,9599.5,-₹91.88 / -0.96%,+₹296.18 / +3.09%,Stop Hit First,Stop,2026-12-08,Loss,-1,2,Top 3 Intraday scanner pick
-2026-12-07,Swing,1,Highest Priority,DIXON,BUY,94,13516.98,12520.06,15510.82,2.0,12550.0,+₹29.94 / +0.24%,+₹2960.82 / +23.59%,Active After Trigger,,,,,3,Top 3 Swing scanner pick
-2026-12-07,Swing,2,Highest Priority,ABCAPITAL,BUY,92,420.84,399.97,462.57,2.0,409.3,+₹9.33 / +2.28%,+₹53.27 / +13.01%,Pending Trigger,,,,,3,Top 3 Swing scanner pick
-2026-12-07,Swing,3,Highest Priority,KOTAKBANK,BUY,92,530.06,498.27,593.64,2.0,510.0,+₹11.73 / +2.30%,+₹83.64 / +16.40%,Pending Trigger,,,,,3,Top 3 Swing scanner pick
-2026-12-07,Intraday,1,Highest Priority,DIXON,BUY,94,13496.94,13220.98,14048.86,2.0,12575.0,-₹645.98 / -5.14%,+₹1473.86 / +11.72%,Stop Hit First,Stop,2026-12-09,Loss,-1,3,Top 3 Intraday scanner pick
-2026-12-07,Intraday,2,Highest Priority,HCLTECH,BUY,94,1517.63,1502.54,1547.8,2.0,1565.6,+₹63.06 / +4.03%,-₹17.80 / -1.14%,Target Hit First,Target,2026-12-08,Win,2.0,3,Top 3 Intraday scanner pick
-2026-12-07,Intraday,3,Highest Priority,OFSS,BUY,94,9759.48,9691.38,9895.68,2.0,9599.5,-₹91.88 / -0.96%,+₹296.18 / +3.09%,Ambiguous Entry Candle,Entry/exit same candle,2026-12-07,Ambiguous,,3,Top 3 Intraday scanner pick
-2026-12-07,Swing,1,Highest Priority,ABCAPITAL,BUY,94,422.69,400.02,468.04,2.0,409.3,+₹9.28 / +2.27%,+₹58.74 / +14.35%,Pending Trigger,,,,,3,Top 3 Swing scanner pick
-2026-12-07,Swing,2,Highest Priority,AUROPHARMA,BUY,94,1906.41,1777.36,2164.49,2.0,1865.3,+₹87.94 / +4.71%,+₹299.19 / +16.04%,Active After Trigger,,,,,3,Top 3 Swing scanner pick
-2026-12-07,Swing,3,Highest Priority,AXISBANK,BUY,94,1465.63,1364.13,1668.62,2.0,1424.0,+₹59.87 / +4.20%,+₹244.62 / +17.18%,Pending Trigger,,,,,3,Top 3 Swing scanner pick
-2026-12-06,Swing,1,Highest Priority,ABCAPITAL,BUY,94,422.69,400.02,468.04,2.0,409.3,+₹9.28 / +2.27%,+₹58.74 / +14.35%,Pending Trigger,,,,,4,Top 3 Swing scanner pick
-2026-12-06,Swing,2,Highest Priority,AUROPHARMA,BUY,94,1906.41,1777.36,2164.49,2.0,1865.3,+₹87.94 / +4.71%,+₹299.19 / +16.04%,Active After Trigger,,,,,4,Top 3 Swing scanner pick
-2026-12-06,Swing,3,Highest Priority,AXISBANK,BUY,94,1465.63,1364.13,1668.62,2.0,1424.0,+₹59.87 / +4.20%,+₹244.62 / +17.18%,Pending Trigger,,,,,4,Top 3 Swing scanner pick
-2026-12-05,Swing,1,Highest Priority,ABCAPITAL,BUY,94,422.69,400.02,468.04,2.0,409.3,+₹9.28 / +2.27%,+₹58.74 / +14.35%,Pending Trigger,,,,,5,Top 3 Swing scanner pick
-2026-12-05,Swing,2,Highest Priority,AUROPHARMA,BUY,94,1906.41,1777.36,2164.49,2.0,1865.3,+₹87.94 / +4.71%,+₹299.19 / +16.04%,Active After Trigger,,,,,5,Top 3 Swing scanner pick
-2026-12-05,Swing,3,Highest Priority,AXISBANK,BUY,94,1465.63,1364.13,1668.62,2.0,1424.0,+₹59.87 / +4.20%,+₹244.62 / +17.18%,Pending Trigger,,,,,5,Top 3 Swing scanner pick
-2026-12-05,Swing,1,Highest Priority,AUROPHARMA,BUY,94,1883.76,1772.99,2105.3,2.0,1865.3,+₹92.31 / +4.95%,+₹240.00 / +12.87%,Active After Trigger,,,,,5,Top 3 Swing scanner pick
-2026-12-05,Swing,2,Highest Priority,ITC,BUY,94,305.36,293.51,329.06,2.0,301.1,+₹7.59 / +2.52%,+₹27.96 / +9.29%,Active After Trigger,,,,,5,Top 3 Swing scanner pick
-2026-12-05,Swing,3,Highest Priority,MARICO,BUY,94,941.18,902.79,1017.96,2.0,938.5,+₹35.71 / +3.81%,+₹79.46 / +8.47%,Active After Trigger,,,,,5,Top 3 Swing scanner pick
-2026-12-04,Swing,1,Highest Priority,ABCAPITAL,BUY,94,422.69,400.02,468.04,2.0,409.3,+₹9.28 / +2.27%,+₹58.74 / +14.35%,Pending Trigger,,,,,6,Top 3 Swing scanner pick
-2026-12-04,Swing,2,Highest Priority,AUROPHARMA,BUY,94,1906.41,1777.36,2164.49,2.0,1865.3,+₹87.94 / +4.71%,+₹299.19 / +16.04%,Active After Trigger,,,,,6,Top 3 Swing scanner pick
-2026-12-04,Swing,3,Highest Priority,AXISBANK,BUY,94,1465.63,1364.13,1668.62,2.0,1424.0,+₹59.87 / +4.20%,+₹244.62 / +17.18%,Pending Trigger,,,,,6,Top 3 Swing scanner pick
-2026-12-04,Swing,1,Highest Priority,IDFCFIRSTB,BUY,94,88.83,83.86,98.76,2.0,83.49,-₹0.37 / -0.44%,+₹15.27 / +18.29%,Pending Trigger,,,,,6,Top 3 Swing scanner pick
-2026-12-04,Swing,2,Highest Priority,LICHSGFIN,BUY,94,619.89,579.8,700.07,2.0,575.5,-₹4.30 / -0.75%,+₹124.57 / +21.65%,Pending Trigger,,,,,6,Top 3 Swing scanner pick
-2026-12-04,Intraday,1,Highest Priority,ADANIENT,BUY,94,2653.3,2587.07,2785.74,2.0,2515.2,-₹71.87 / -2.86%,+₹270.54 / +10.76%,Pending Trigger,,,,,6,Top 3 Intraday scanner pick
-2026-12-04,Intraday,2,Highest Priority,POLYCAB,SELL,94,7389.69,7516.38,7136.31,2.0,7450.0,+₹66.38 / +0.89%,+₹313.69 / +4.21%,Stop Hit First,Stop,2026-12-08,Loss,-1,6,Top 3 Intraday scanner pick
-2026-12-04,Intraday,3,Highest Priority,POWERGRID,SELL,94,262.92,266.65,255.47,2.0,264.35,+₹2.30 / +0.87%,+₹8.88 / +3.36%,Stop Hit First,Stop,2026-12-09,Loss,-1,6,Top 3 Intraday scanner pick
-2026-12-02,Intraday,1,Highest Priority,BOSCHLTD,BUY,94,54183.15,53389.07,55771.31,2.0,56820.0,+₹3430.93 / +6.04%,-₹1048.69 / -1.85%,Stop Hit First,Stop,2026-12-02,Loss,-1,8,Top 3 Intraday scanner pick
-2026-11-30,Swing,2,Highest Priority,AXISBANK,BUY,94,1418.23,1328.59,1597.5,2.0,1424.0,+₹95.41 / +6.70%,+₹173.50 / +12.18%,Active After Trigger,,,,,10,Top 3 Swing scanner pick
-2026-11-30,Swing,3,Highest Priority,BAJAJFINSV,BUY,94,1889.47,1818.94,2030.54,2.0,1835.5,+₹16.56 / +0.90%,+₹195.04 / +10.63%,Stop Hit First,Stop,2026-12-02,Loss,-1,10,Top 3 Swing scanner pick
-2026-11-30,Intraday,1,Highest Priority,LUPIN,BUY,94,2115.22,2094.98,2155.71,2.0,2096.1,+₹1.12 / +0.05%,+₹59.61 / +2.84%,Target Hit First,Target,2026-12-01,Win,2.0,10,Top 3 Intraday scanner pick
-2026-11-30,Intraday,2,Highest Priority,OFSS,BUY,94,9652.77,9451.44,10055.42,2.0,9599.5,+₹148.06 / +1.54%,+₹455.92 / +4.75%,Stop Hit First,Stop,2026-12-04,Loss,-1,10,Top 3 Intraday scanner pick
-2026-11-30,Swing,1,Highest Priority,ABCAPITAL,BUY,94,418.44,401.15,453.0,2.0,409.3,+₹8.15 / +1.99%,+₹43.70 / +10.68%,Active After Trigger,,,,,10,Top 3 Swing scanner pick
-2026-11-30,Swing,2,Highest Priority,INDIGO,BUY,94,5711.4,5391.64,6350.91,2.0,5664.0,+₹272.36 / +4.81%,+₹686.91 / +12.13%,Active After Trigger,,,,,10,Top 3 Swing scanner pick
-2026-11-30,Swing,3,Highest Priority,SBILIFE,BUY,92,1860.11,1766.53,2047.28,2.0,1789.5,+₹22.97 / +1.28%,+₹257.78 / +14.41%,Stop Hit First,Stop,2026-12-09,Loss,-1,10,Top 3 Swing scanner pick
-2026-11-29,Swing,1,Highest Priority,ABCAPITAL,BUY,94,418.44,401.15,453.0,2.0,409.3,+₹8.15 / +1.99%,+₹43.70 / +10.68%,Active After Trigger,,,,,11,Top 3 Swing scanner pick
-2026-11-29,Swing,2,Highest Priority,INDIGO,BUY,94,5711.4,5391.64,6350.91,2.0,5664.0,+₹272.36 / +4.81%,+₹686.91 / +12.13%,Active After Trigger,,,,,11,Top 3 Swing scanner pick
-2026-11-29,Swing,3,Highest Priority,SBILIFE,BUY,92,1860.11,1766.53,2047.28,2.0,1789.5,+₹22.97 / +1.28%,+₹257.78 / +14.41%,Stop Hit First,Stop,2026-12-09,Loss,-1,11,Top 3 Swing scanner pick
-2026-11-28,Swing,1,Highest Priority,ABCAPITAL,BUY,94,418.44,401.15,453.0,2.0,409.3,+₹8.15 / +1.99%,+₹43.70 / +10.68%,Active After Trigger,,,,,12,Top 3 Swing scanner pick
-2026-11-28,Swing,2,Highest Priority,INDIGO,BUY,94,5711.4,5391.64,6350.91,2.0,5664.0,+₹272.36 / +4.81%,+₹686.91 / +12.13%,Active After Trigger,,,,,12,Top 3 Swing scanner pick
-2026-11-28,Swing,3,Highest Priority,SBILIFE,BUY,92,1860.11,1766.53,2047.28,2.0,1789.5,+₹22.97 / +1.28%,+₹257.78 / +14.41%,Stop Hit First,Stop,2026-12-09,Loss,-1,12,Top 3 Swing scanner pick
-2026-11-28,Swing,1,Highest Priority,AUROPHARMA,BUY,94,1855.7,1773.58,2019.96,2.0,1865.3,+₹91.72 / +4.92%,+₹154.66 / +8.29%,Active After Trigger,,,,,12,Top 3 Swing scanner pick
-2026-11-28,Swing,2,Highest Priority,BAJFINANCE,BUY,94,1127.6,1074.51,1233.79,2.0,1073.4,-₹1.11 / -0.10%,+₹160.39 / +14.94%,Pending Trigger,,,,,12,Top 3 Swing scanner pick
-2026-11-28,Swing,3,Highest Priority,HDFCLIFE,BUY,94,610.12,565.81,698.74,2.0,580.75,+₹14.94 / +2.57%,+₹117.99 / +20.32%,Pending Trigger,,,,,12,Top 3 Swing scanner pick
-2026-11-27,Swing,1,Highest Priority,ABCAPITAL,BUY,94,418.44,401.15,453.0,2.0,409.3,+₹8.15 / +1.99%,+₹43.70 / +10.68%,Active After Trigger,,,,,13,Top 3 Swing scanner pick
-2026-11-27,Intraday,1,Highest Priority,MUTHOOTFIN,BUY,94,2638.47,2570.41,2774.59,2.0,2567.3,-₹3.11 / -0.12%,+₹207.29 / +8.07%,Stop Hit First,Stop,2026-11-30,Loss,-1,13,Top 3 Intraday scanner pick
-2026-11-27,Swing,1,Highest Priority,ABB,BUY,94,7052.08,6727.79,7700.65,2.0,7419.0,+₹691.21 / +9.32%,+₹281.65 / +3.80%,Active After Trigger,,,,,13,Top 3 Swing scanner pick
-2026-11-27,Swing,2,Highest Priority,GAIL,BUY,94,189.13,184.03,199.32,2.0,201.38,+₹17.35 / +8.62%,-₹2.06 / -1.02%,Target Hit First,Target,2026-12-08,Win,2.0,13,Top 3 Swing scanner pick
-2026-11-27,Swing,3,Highest Priority,HDFCLIFE,BUY,94,610.32,565.82,699.31,2.0,580.75,+₹14.93 / +2.57%,+₹118.56 / +20.41%,Pending Trigger,,,,,13,Top 3 Swing scanner pick
-2026-11-26,Swing,1,Highest Priority,BAJFINANCE,BUY,94,1127.6,1074.51,1233.79,2.0,1073.4,-₹1.11 / -0.10%,+₹160.39 / +14.94%,Pending Trigger,,,,,14,Top 3 Swing scanner pick
-2026-11-26,Swing,2,Highest Priority,HDFCLIFE,BUY,94,610.12,565.81,698.74,2.0,580.75,+₹14.94 / +2.57%,+₹117.99 / +20.32%,Pending Trigger,,,,,14,Top 3 Swing scanner pick
-2026-11-26,Swing,3,Highest Priority,INDIGO,BUY,94,5711.4,5392.69,6348.82,2.0,5664.0,+₹271.31 / +4.79%,+₹684.82 / +12.09%,Active After Trigger,,,,,14,Top 3 Swing scanner pick
-2026-11-26,Swing,1,Highest Priority,HDFCLIFE,BUY,90,610.12,565.85,698.66,2.0,580.75,+₹14.90 / +2.57%,+₹117.91 / +20.30%,Pending Trigger,,,,,14,Top 3 Swing scanner pick
-2026-11-26,Swing,1,Highest Priority,BHARTIARTL,BUY,92,2177.25,2065.89,2399.96,2.0,2000.0,-₹65.89 / -3.29%,+₹399.96 / +20.00%,Pending Trigger,,,,,14,Top 3 Swing scanner pick
-2026-11-26,Swing,2,Highest Priority,DIXON,BUY,92,13547.04,12568.36,15504.39,2.0,12550.0,-₹18.36 / -0.15%,+₹2954.39 / +23.54%,Stop Hit First,Stop,2026-12-10,Loss,-1,14,Top 3 Swing scanner pick
-2026-11-26,Swing,3,Highest Priority,TVSMOTOR,BUY,92,4634.15,4348.68,5205.1,2.0,4320.0,-₹28.68 / -0.66%,+₹885.10 / +20.49%,Pending Trigger,,,,,14,Top 3 Swing scanner pick
-2026-11-26,Intraday,1,Highest Priority,RECLTD,BUY,94,299.6,295.68,307.44,2.0,290.4,-₹5.28 / -1.82%,+₹17.04 / +5.87%,Stop Hit First,Stop,2026-11-27,Loss,-1,14,Top 3 Intraday scanner pick
-2026-11-26,Intraday,2,Highest Priority,TATACONSUM,BUY,94,1188.17,1164.45,1235.61,2.0,1132.0,-₹32.45 / -2.87%,+₹103.61 / +9.15%,Pending Trigger,,,,,14,Top 3 Intraday scanner pick
-2026-11-25,Swing,1,Highest Priority,ADANIPORTS,BUY,94,1948.79,1870.3,2105.77,2.0,1882.8,+₹12.50 / +0.66%,+₹222.97 / +11.84%,Pending Trigger,,,,,15,Top 3 Swing scanner pick
-2026-11-25,Swing,2,Highest Priority,DRREDDY,BUY,94,1411.12,1365.96,1501.43,2.0,1417.0,+₹51.04 / +3.60%,+₹84.43 / +5.96%,Active After Trigger,,,,,15,Top 3 Swing scanner pick
-2026-11-25,Swing,3,Highest Priority,GAIL,BUY,94,189.13,183.65,200.08,2.0,201.38,+₹17.73 / +8.80%,-₹1.30 / -0.65%,Target Hit First,Target,2026-12-08,Win,2.0,15,Top 3 Swing scanner pick
-2026-11-25,Intraday,1,Highest Priority,RECLTD,BUY,94,299.6,295.68,307.44,2.0,290.4,-₹5.28 / -1.82%,+₹17.04 / +5.87%,Stop Hit First,Stop,2026-11-27,Loss,-1,15,Top 3 Intraday scanner pick
-2026-11-25,Intraday,2,Highest Priority,TATACONSUM,BUY,94,1188.17,1164.45,1235.61,2.0,1132.0,-₹32.45 / -2.87%,+₹103.61 / +9.15%,Pending Trigger,,,,,15,Top 3 Intraday scanner pick
-2026-11-25,Intraday,1,Highest Priority,AUBANK,BUY,94,1008.56,978.59,1068.51,2.0,952.0,-₹26.59 / -2.79%,+₹116.51 / +12.24%,Stop Hit First,Stop,2026-11-27,Loss,-1,15,Top 3 Intraday scanner pick
-2026-11-25,Intraday,2,Highest Priority,JSWSTEEL,SELL,94,1298.5,1318.3,1258.89,2.0,1314.0,+₹4.30 / +0.33%,+₹55.11 / +4.19%,Stop Hit First,Stop,2026-11-27,Loss,-1,15,Top 3 Intraday scanner pick
-2026-11-25,Intraday,3,Highest Priority,LT,SELL,94,4119.84,4169.19,4021.15,2.0,4124.5,+₹44.69 / +1.08%,+₹103.35 / +2.51%,Stop Hit First,Stop,2026-11-30,Loss,-1,15,Top 3 Intraday scanner pick
-2026-11-25,Swing,1,Highest Priority,BHARTIARTL,BUY,92,2177.25,2065.89,2399.96,2.0,2000.0,-₹65.89 / -3.29%,+₹399.96 / +20.00%,Pending Trigger,,,,,15,Top 3 Swing scanner pick
-2026-11-25,Swing,2,Highest Priority,DIXON,BUY,92,13547.04,12568.36,15504.39,2.0,12550.0,-₹18.36 / -0.15%,+₹2954.39 / +23.54%,Stop Hit First,Stop,2026-12-10,Loss,-1,15,Top 3 Swing scanner pick
-2026-11-25,Swing,3,Highest Priority,TVSMOTOR,BUY,92,4634.15,4348.68,5205.1,2.0,4320.0,-₹28.68 / -0.66%,+₹885.10 / +20.49%,Stop Hit First,Stop,2026-12-01,Loss,-1,15,Top 3 Swing scanner pick
-2026-11-24,Swing,1,Highest Priority,BHARTIARTL,BUY,92,2177.25,2065.89,2399.96,2.0,2000.0,-₹65.89 / -3.29%,+₹399.96 / +20.00%,Pending Trigger,,,,,16,Top 3 Swing scanner pick
-2026-11-24,Swing,2,Highest Priority,DIXON,BUY,92,13547.04,12568.36,15504.39,2.0,12550.0,-₹18.36 / -0.15%,+₹2954.39 / +23.54%,Stop Hit First,Stop,2026-12-10,Loss,-1,16,Top 3 Swing scanner pick
-2026-11-24,Swing,3,Highest Priority,TVSMOTOR,BUY,92,4634.15,4348.68,5205.1,2.0,4320.0,-₹28.68 / -0.66%,+₹885.10 / +20.49%,Stop Hit First,Stop,2026-12-01,Loss,-1,16,Top 3 Swing scanner pick
-2026-11-23,Swing,1,Highest Priority,DIXON,BUY,92,13547.04,12568.36,15504.39,2.0,12550.0,-₹18.36 / -0.15%,+₹2954.39 / +23.54%,Stop Hit First,Stop,2026-12-10,Loss,-1,17,Top 3 Swing scanner pick
-2026-11-23,Swing,2,Highest Priority,TVSMOTOR,BUY,92,4634.15,4348.68,5205.1,2.0,4320.0,-₹28.68 / -0.66%,+₹885.10 / +20.49%,Stop Hit First,Stop,2026-12-01,Loss,-1,17,Top 3 Swing scanner pick
-2026-11-23,Swing,3,Highest Priority,ABCAPITAL,BUY,90,427.95,394.17,495.52,2.0,409.3,+₹15.13 / +3.70%,+₹86.22 / +21.07%,Pending Trigger,,,,,17,Top 3 Swing scanner pick
-2026-11-21,Swing,1,Highest Priority,TVSMOTOR,BUY,94,4610.6,4341.89,5148.03,2.0,4320.0,-₹21.89 / -0.51%,+₹828.03 / +19.17%,Stop Hit First,Stop,2026-12-01,Loss,-1,19,Top 3 Swing scanner pick
-2026-11-20,Swing,1,Highest Priority,LUPIN,SELL,94,1942.31,2067.17,1692.58,2.0,2097.9,-₹30.73 / -1.46%,+₹405.32 / +19.32%,Pending Trigger,,,,,20,Top 3 Swing scanner pick
-2026-11-19,Swing,1,Highest Priority,TVSMOTOR,BUY,94,4610.6,4341.89,5148.03,2.0,4320.0,-₹21.89 / -0.51%,+₹828.03 / +19.17%,Stop Hit First,Stop,2026-12-01,Loss,-1,21,Top 3 Swing scanner pick
-2026-11-19,Swing,1,Highest Priority,LUPIN,SELL,94,1942.31,2067.17,1692.58,2.0,2097.9,-₹30.73 / -1.46%,+₹405.32 / +19.32%,Pending Trigger,,,,,21,Top 3 Swing scanner pick
-2026-11-19,Swing,1,Highest Priority,JINDALSTEL,BUY,94,1143.68,1107.42,1216.22,2.0,1122.3,+₹14.88 / +1.33%,+₹93.92 / +8.37%,Ambiguous Entry Candle,Entry/exit same candle,2026-11-25,Ambiguous,,21,Top 3 Swing scanner pick
-2026-11-19,Swing,2,Highest Priority,JSWSTEEL,BUY,92,1341.08,1303.54,1416.16,2.0,1315.0,+₹11.46 / +0.87%,+₹101.16 / +7.69%,Stop Hit First,Stop,2026-12-03,Loss,-1,21,Top 3 Swing scanner pick
-2026-11-19,Swing,3,Highest Priority,BHARTIARTL,BUY,90,2170.63,2035.8,2440.3,2.0,2000.0,-₹35.80 / -1.79%,+₹440.30 / +22.02%,Stop Hit First,Stop,2026-12-03,Loss,-1,21,Top 3 Swing scanner pick
-2026-11-18,Swing,2,Highest Priority,BHARTIARTL,BUY,90,2170.63,2035.8,2440.3,2.0,2000.0,-₹35.80 / -1.79%,+₹440.30 / +22.02%,Stop Hit First,Stop,2026-12-03,Loss,-1,22,Top 3 Swing scanner pick
-2026-11-18,Swing,1,Highest Priority,JSWSTEEL,BUY,94,1351.5,1311.13,1432.23,2.0,1315.0,+₹3.87 / +0.29%,+₹117.23 / +8.91%,Stop Hit First,Stop,2026-12-03,Loss,-1,22,Top 3 Swing scanner pick
-2026-11-18,Intraday,1,Highest Priority,APLAPOLLO,SELL,94,2184.12,2216.95,2118.47,2.0,1607.0,+₹609.95 / +37.96%,-₹511.47 / -31.83%,Target Hit First,Target,2026-11-20,Win,2.0,22,Top 3 Intraday scanner pick
-2026-11-18,Intraday,2,Highest Priority,GRASIM,SELL,94,3048.69,3083.44,2979.18,2.0,3175.0,-₹91.56 / -2.88%,+₹195.82 / +6.17%,Stop Hit First,Stop,2026-11-19,Loss,-1,22,Top 3 Intraday scanner pick
-2026-11-17,Swing,1,Highest Priority,BHARTIARTL,BUY,90,2170.63,2035.8,2440.3,2.0,2000.0,-₹35.80 / -1.79%,+₹440.30 / +22.02%,Stop Hit First,Stop,2026-12-03,Loss,-1,23,Top 3 Swing scanner pick
-2026-11-17,Intraday,1,Highest Priority,APLAPOLLO,SELL,94,2184.12,2216.95,2118.47,2.0,1607.0,+₹609.95 / +37.96%,-₹511.47 / -31.83%,Target Hit First,Target,2026-11-20,Win,2.0,23,Top 3 Intraday scanner pick
-2026-11-17,Intraday,2,Highest Priority,GRASIM,SELL,94,3048.69,3083.44,2979.18,2.0,3175.0,-₹91.56 / -2.88%,+₹195.82 / +6.17%,Stop Hit First,Stop,2026-11-19,Loss,-1,23,Top 3 Intraday scanner pick
-2026-11-17,Swing,1,Highest Priority,JSWSTEEL,BUY,94,1351.5,1311.13,1432.23,2.0,1315.0,+₹3.87 / +0.29%,+₹117.23 / +8.91%,Stop Hit First,Stop,2026-12-03,Loss,-1,23,Top 3 Swing scanner pick
-2026-11-16,Swing,1,Highest Priority,JSWSTEEL,BUY,94,1351.5,1311.13,1432.23,2.0,1315.0,+₹3.87 / +0.29%,+₹117.23 / +8.91%,Stop Hit First,Stop,2026-12-03,Loss,-1,24,Top 3 Swing scanner pick
-2026-11-13,Swing,1,Highest Priority,WIPRO,BUY,92,202.4,190.28,226.65,2.0,200.03,+₹9.75 / +4.87%,+₹26.62 / +13.31%,Active After Trigger,,,,,27,Top 3 Swing scanner pick
+2026-12-10,Swing,1,Highest Priority,BEL,BUY,94,422.84,401.03,466.47,2.0,420.6,+₹19.57 / +4.65%,+₹45.87 / +10.91%,Pending Trigger,,,,,1,Top 3 Swing scanner pick
+2026-12-10,Swing,2,Highest Priority,CIPLA,BUY,94,1510.41,1425.71,1679.82,2.0,1496.0,+₹70.29 / +4.70%,+₹183.82 / +12.29%,Pending Trigger,,,,,1,Top 3 Swing scanner pick
+2026-12-10,Swing,3,Highest Priority,ABB,BUY,92,7521.01,6969.46,8624.11,2.0,7404.0,+₹434.54 / +5.87%,+₹1220.11 / +16.48%,Pending Trigger,,,,,1,Top 3 Swing scanner pick
+2026-12-10,Intraday,1,Highest Priority,CHOLAFIN,BUY,94,1770.53,1749.66,1812.29,2.0,1746.1,-₹3.56 / -0.20%,+₹66.19 / +3.79%,Stop Hit First,Stop,2026-12-11,Loss,-1,1,Top 3 Intraday scanner pick
+2026-12-10,Intraday,2,Highest Priority,TVSMOTOR,SELL,94,4309.06,4375.64,4175.91,2.0,4356.4,+₹19.24 / +0.44%,+₹180.49 / +4.14%,Stop Hit First,Stop,2026-12-11,Loss,-1,1,Top 3 Intraday scanner pick
+2026-12-10,Swing,1,Highest Priority,ICICIBANK,BUY,94,1684.96,1580.05,1894.79,2.0,1652.8,+₹72.75 / +4.40%,+₹241.99 / +14.64%,Pending Trigger,,,,,1,Top 3 Swing scanner pick
+2026-12-10,Swing,2,Highest Priority,MARICO,BUY,94,952.4,913.13,1030.95,2.0,942.5,+₹29.37 / +3.12%,+₹88.45 / +9.38%,Pending Trigger,,,,,1,Top 3 Swing scanner pick
+2026-12-10,Swing,3,Highest Priority,TATACONSUM,BUY,94,1167.63,1104.72,1293.46,2.0,1146.5,+₹41.78 / +3.64%,+₹146.96 / +12.82%,Pending Trigger,,,,,1,Top 3 Swing scanner pick
+2026-12-10,Intraday,1,Highest Priority,LICHSGFIN,SELL,94,586.52,599.26,561.05,2.0,570.5,+₹28.76 / +5.04%,+₹9.45 / +1.66%,Active After Trigger,,,,,1,Top 3 Intraday scanner pick
+2026-12-10,Intraday,2,Highest Priority,MOTHERSON,BUY,94,169.78,168.67,172.0,2.0,166.96,-₹1.71 / -1.02%,+₹5.04 / +3.02%,Ambiguous Entry Candle,Entry/exit same candle,2026-12-10,Ambiguous,,1,Top 3 Intraday scanner pick
+2026-12-09,Swing,1,Highest Priority,MOTHERSON,BUY,94,171.84,160.28,194.97,2.0,166.96,+₹6.68 / +4.00%,+₹28.01 / +16.78%,Active After Trigger,,,,,2,Top 3 Swing scanner pick
+2026-12-09,Swing,1,Highest Priority,COALINDIA,SELL,94,387.37,398.12,365.88,2.0,390.55,+₹7.57 / +1.94%,+₹24.67 / +6.32%,Active After Trigger,,,,,2,Top 3 Swing scanner pick
+2026-12-09,Swing,2,Highest Priority,DIXON,BUY,94,13516.98,12520.06,15510.82,2.0,12480.0,-₹40.06 / -0.32%,+₹3030.82 / +24.29%,Stop Hit First,Stop,2026-12-11,Loss,-1,2,Top 3 Swing scanner pick
+2026-12-09,Swing,3,Highest Priority,KOTAKBANK,BUY,92,530.06,498.27,593.64,2.0,511.0,+₹12.73 / +2.49%,+₹82.64 / +16.17%,Pending Trigger,,,,,2,Top 3 Swing scanner pick
+2026-12-09,Intraday,1,Highest Priority,HCLTECH,BUY,94,1557.11,1537.43,1596.46,2.0,1544.3,+₹6.87 / +0.44%,+₹52.16 / +3.38%,Target Hit First,Target,2026-12-09,Win,2.0,2,Top 3 Intraday scanner pick
+2026-12-09,Intraday,2,Highest Priority,POLYCAB,BUY,94,7625.22,7551.69,7772.27,2.0,7372.0,-₹179.69 / -2.44%,+₹400.27 / +5.43%,Stop Hit First,Stop,2026-12-09,Loss,-1,2,Top 3 Intraday scanner pick
+2026-12-09,Intraday,3,Highest Priority,TECHM,BUY,94,959.92,950.87,978.01,2.0,950.8,-₹0.07 / -0.01%,+₹27.21 / +2.86%,Ambiguous Entry Candle,Entry/exit same candle,2026-12-09,Ambiguous,,2,Top 3 Intraday scanner pick
+2026-12-08,Swing,1,Highest Priority,AUBANK,SELL,94,957.18,1025.58,820.38,2.0,955.0,+₹70.58 / +7.39%,+₹134.62 / +14.10%,Active After Trigger,,,,,3,Top 3 Swing scanner pick
+2026-12-08,Swing,2,Highest Priority,BPCL,SELL,94,293.91,313.36,255.02,2.0,298.95,+₹14.41 / +4.82%,+₹43.93 / +14.69%,Pending Trigger,,,,,3,Top 3 Swing scanner pick
+2026-12-08,Swing,3,Highest Priority,COALINDIA,SELL,94,388.47,398.05,369.31,2.0,390.55,+₹7.50 / +1.92%,+₹21.24 / +5.44%,Active After Trigger,,,,,3,Top 3 Swing scanner pick
+2026-12-08,Intraday,1,Highest Priority,HCLTECH,BUY,94,1557.11,1537.43,1596.46,2.0,1544.3,+₹6.87 / +0.44%,+₹52.16 / +3.38%,Target Hit First,Target,2026-12-09,Win,2.0,3,Top 3 Intraday scanner pick
+2026-12-08,Intraday,2,Highest Priority,POLYCAB,BUY,94,7625.22,7551.69,7772.27,2.0,7372.0,-₹179.69 / -2.44%,+₹400.27 / +5.43%,Stop Hit First,Stop,2026-12-09,Loss,-1,3,Top 3 Intraday scanner pick
+2026-12-08,Intraday,3,Highest Priority,TECHM,BUY,94,959.92,950.87,978.01,2.0,950.8,-₹0.07 / -0.01%,+₹27.21 / +2.86%,Ambiguous Entry Candle,Entry/exit same candle,2026-12-09,Ambiguous,,3,Top 3 Intraday scanner pick
+2026-12-08,Swing,1,Highest Priority,ABCAPITAL,BUY,94,422.69,400.02,468.04,2.0,407.4,+₹7.38 / +1.81%,+₹60.64 / +14.88%,Pending Trigger,,,,,3,Top 3 Swing scanner pick
+2026-12-08,Swing,2,Highest Priority,AUROPHARMA,BUY,94,1906.41,1777.36,2164.49,2.0,1895.4,+₹118.04 / +6.23%,+₹269.09 / +14.20%,Active After Trigger,,,,,3,Top 3 Swing scanner pick
+2026-12-08,Swing,3,Highest Priority,AXISBANK,BUY,94,1465.63,1364.13,1668.62,2.0,1429.2,+₹65.07 / +4.55%,+₹239.42 / +16.75%,Pending Trigger,,,,,3,Top 3 Swing scanner pick
+2026-12-08,Intraday,1,Highest Priority,DIXON,BUY,94,13496.94,13220.98,14048.86,2.0,12480.0,-₹740.98 / -5.94%,+₹1568.86 / +12.57%,Stop Hit First,Stop,2026-12-09,Loss,-1,3,Top 3 Intraday scanner pick
+2026-12-08,Intraday,2,Highest Priority,HCLTECH,BUY,94,1517.63,1502.54,1547.8,2.0,1544.3,+₹41.76 / +2.70%,+₹3.50 / +0.23%,Target Hit First,Target,2026-12-08,Win,2.0,3,Top 3 Intraday scanner pick
+2026-12-08,Intraday,3,Highest Priority,OFSS,BUY,94,9759.48,9691.38,9895.68,2.0,9500.0,-₹191.38 / -2.01%,+₹395.68 / +4.17%,Stop Hit First,Stop,2026-12-08,Loss,-1,3,Top 3 Intraday scanner pick
+2026-12-07,Swing,1,Highest Priority,DIXON,BUY,94,13516.98,12520.06,15510.82,2.0,12480.0,-₹40.06 / -0.32%,+₹3030.82 / +24.29%,Stop Hit First,Stop,2026-12-11,Loss,-1,4,Top 3 Swing scanner pick
+2026-12-07,Swing,2,Highest Priority,ABCAPITAL,BUY,92,420.84,399.97,462.57,2.0,407.4,+₹7.43 / +1.82%,+₹55.17 / +13.54%,Pending Trigger,,,,,4,Top 3 Swing scanner pick
+2026-12-07,Swing,3,Highest Priority,KOTAKBANK,BUY,92,530.06,498.27,593.64,2.0,511.0,+₹12.73 / +2.49%,+₹82.64 / +16.17%,Pending Trigger,,,,,4,Top 3 Swing scanner pick
+2026-12-07,Intraday,1,Highest Priority,DIXON,BUY,94,13496.94,13220.98,14048.86,2.0,12480.0,-₹740.98 / -5.94%,+₹1568.86 / +12.57%,Stop Hit First,Stop,2026-12-09,Loss,-1,4,Top 3 Intraday scanner pick
+2026-12-07,Intraday,2,Highest Priority,HCLTECH,BUY,94,1517.63,1502.54,1547.8,2.0,1544.3,+₹41.76 / +2.70%,+₹3.50 / +0.23%,Target Hit First,Target,2026-12-08,Win,2.0,4,Top 3 Intraday scanner pick
+2026-12-07,Intraday,3,Highest Priority,OFSS,BUY,94,9759.48,9691.38,9895.68,2.0,9500.0,-₹191.38 / -2.01%,+₹395.68 / +4.17%,Ambiguous Entry Candle,Entry/exit same candle,2026-12-07,Ambiguous,,4,Top 3 Intraday scanner pick
+2026-12-07,Swing,1,Highest Priority,ABCAPITAL,BUY,94,422.69,400.02,468.04,2.0,407.4,+₹7.38 / +1.81%,+₹60.64 / +14.88%,Pending Trigger,,,,,4,Top 3 Swing scanner pick
+2026-12-07,Swing,2,Highest Priority,AUROPHARMA,BUY,94,1906.41,1777.36,2164.49,2.0,1895.4,+₹118.04 / +6.23%,+₹269.09 / +14.20%,Active After Trigger,,,,,4,Top 3 Swing scanner pick
+2026-12-07,Swing,3,Highest Priority,AXISBANK,BUY,94,1465.63,1364.13,1668.62,2.0,1429.2,+₹65.07 / +4.55%,+₹239.42 / +16.75%,Pending Trigger,,,,,4,Top 3 Swing scanner pick
+2026-12-06,Swing,1,Highest Priority,ABCAPITAL,BUY,94,422.69,400.02,468.04,2.0,407.4,+₹7.38 / +1.81%,+₹60.64 / +14.88%,Pending Trigger,,,,,5,Top 3 Swing scanner pick
+2026-12-06,Swing,2,Highest Priority,AUROPHARMA,BUY,94,1906.41,1777.36,2164.49,2.0,1895.4,+₹118.04 / +6.23%,+₹269.09 / +14.20%,Active After Trigger,,,,,5,Top 3 Swing scanner pick
+2026-12-06,Swing,3,Highest Priority,AXISBANK,BUY,94,1465.63,1364.13,1668.62,2.0,1429.2,+₹65.07 / +4.55%,+₹239.42 / +16.75%,Pending Trigger,,,,,5,Top 3 Swing scanner pick
+2026-12-05,Swing,1,Highest Priority,ABCAPITAL,BUY,94,422.69,400.02,468.04,2.0,407.4,+₹7.38 / +1.81%,+₹60.64 / +14.88%,Pending Trigger,,,,,6,Top 3 Swing scanner pick
+2026-12-05,Swing,2,Highest Priority,AUROPHARMA,BUY,94,1906.41,1777.36,2164.49,2.0,1895.4,+₹118.04 / +6.23%,+₹269.09 / +14.20%,Active After Trigger,,,,,6,Top 3 Swing scanner pick
+2026-12-05,Swing,3,Highest Priority,AXISBANK,BUY,94,1465.63,1364.13,1668.62,2.0,1429.2,+₹65.07 / +4.55%,+₹239.42 / +16.75%,Pending Trigger,,,,,6,Top 3 Swing scanner pick
+2026-12-05,Swing,1,Highest Priority,AUROPHARMA,BUY,94,1883.76,1772.99,2105.3,2.0,1895.4,+₹122.41 / +6.46%,+₹209.90 / +11.07%,Active After Trigger,,,,,6,Top 3 Swing scanner pick
+2026-12-05,Swing,2,Highest Priority,ITC,BUY,94,305.36,293.51,329.06,2.0,303.2,+₹9.69 / +3.20%,+₹25.86 / +8.53%,Active After Trigger,,,,,6,Top 3 Swing scanner pick
+2026-12-05,Swing,3,Highest Priority,MARICO,BUY,94,941.18,902.79,1017.96,2.0,942.5,+₹39.71 / +4.21%,+₹75.46 / +8.01%,Active After Trigger,,,,,6,Top 3 Swing scanner pick
+2026-12-04,Swing,1,Highest Priority,ABCAPITAL,BUY,94,422.69,400.02,468.04,2.0,407.4,+₹7.38 / +1.81%,+₹60.64 / +14.88%,Pending Trigger,,,,,7,Top 3 Swing scanner pick
+2026-12-04,Swing,2,Highest Priority,AUROPHARMA,BUY,94,1906.41,1777.36,2164.49,2.0,1895.4,+₹118.04 / +6.23%,+₹269.09 / +14.20%,Active After Trigger,,,,,7,Top 3 Swing scanner pick
+2026-12-04,Swing,3,Highest Priority,AXISBANK,BUY,94,1465.63,1364.13,1668.62,2.0,1429.2,+₹65.07 / +4.55%,+₹239.42 / +16.75%,Pending Trigger,,,,,7,Top 3 Swing scanner pick
+2026-12-04,Swing,1,Highest Priority,IDFCFIRSTB,BUY,94,88.83,83.86,98.76,2.0,83.38,-₹0.48 / -0.58%,+₹15.38 / +18.45%,Pending Trigger,,,,,7,Top 3 Swing scanner pick
+2026-12-04,Swing,2,Highest Priority,LICHSGFIN,BUY,94,619.89,579.8,700.07,2.0,570.5,-₹9.30 / -1.63%,+₹129.57 / +22.71%,Pending Trigger,,,,,7,Top 3 Swing scanner pick
+2026-12-04,Intraday,1,Highest Priority,ADANIENT,BUY,94,2653.3,2587.07,2785.74,2.0,2492.2,-₹94.87 / -3.81%,+₹293.54 / +11.78%,Pending Trigger,,,,,7,Top 3 Intraday scanner pick
+2026-12-04,Intraday,2,Highest Priority,POLYCAB,SELL,94,7389.69,7516.38,7136.31,2.0,7372.0,+₹144.38 / +1.96%,+₹235.69 / +3.20%,Stop Hit First,Stop,2026-12-08,Loss,-1,7,Top 3 Intraday scanner pick
+2026-12-04,Intraday,3,Highest Priority,POWERGRID,SELL,94,262.92,266.65,255.47,2.0,265.8,+₹0.85 / +0.32%,+₹10.33 / +3.89%,Stop Hit First,Stop,2026-12-09,Loss,-1,7,Top 3 Intraday scanner pick
+2026-12-02,Intraday,1,Highest Priority,BOSCHLTD,BUY,94,54183.15,53389.07,55771.31,2.0,56875.0,+₹3485.93 / +6.13%,-₹1103.69 / -1.94%,Stop Hit First,Stop,2026-12-02,Loss,-1,9,Top 3 Intraday scanner pick
+2026-11-30,Swing,2,Highest Priority,AXISBANK,BUY,94,1418.23,1328.59,1597.5,2.0,1429.2,+₹100.61 / +7.04%,+₹168.30 / +11.78%,Active After Trigger,,,,,11,Top 3 Swing scanner pick
+2026-11-30,Swing,3,Highest Priority,BAJAJFINSV,BUY,94,1889.47,1818.94,2030.54,2.0,1823.7,+₹4.76 / +0.26%,+₹206.84 / +11.34%,Stop Hit First,Stop,2026-12-02,Loss,-1,11,Top 3 Swing scanner pick
+2026-11-30,Intraday,1,Highest Priority,LUPIN,BUY,94,2115.22,2094.98,2155.71,2.0,2098.3,+₹3.32 / +0.16%,+₹57.41 / +2.74%,Target Hit First,Target,2026-12-01,Win,2.0,11,Top 3 Intraday scanner pick
+2026-11-30,Intraday,2,Highest Priority,OFSS,BUY,94,9652.77,9451.44,10055.42,2.0,9500.0,+₹48.56 / +0.51%,+₹555.42 / +5.85%,Stop Hit First,Stop,2026-12-04,Loss,-1,11,Top 3 Intraday scanner pick
+2026-11-30,Swing,1,Highest Priority,ABCAPITAL,BUY,94,418.44,401.15,453.0,2.0,407.4,+₹6.25 / +1.53%,+₹45.60 / +11.19%,Active After Trigger,,,,,11,Top 3 Swing scanner pick
+2026-11-30,Swing,2,Highest Priority,INDIGO,BUY,94,5711.4,5391.64,6350.91,2.0,5671.5,+₹279.86 / +4.93%,+₹679.41 / +11.98%,Active After Trigger,,,,,11,Top 3 Swing scanner pick
+2026-11-30,Swing,3,Highest Priority,SBILIFE,BUY,92,1860.11,1766.53,2047.28,2.0,1775.4,+₹8.87 / +0.50%,+₹271.88 / +15.31%,Stop Hit First,Stop,2026-12-09,Loss,-1,11,Top 3 Swing scanner pick
+2026-11-29,Swing,1,Highest Priority,ABCAPITAL,BUY,94,418.44,401.15,453.0,2.0,407.4,+₹6.25 / +1.53%,+₹45.60 / +11.19%,Active After Trigger,,,,,12,Top 3 Swing scanner pick
+2026-11-29,Swing,2,Highest Priority,INDIGO,BUY,94,5711.4,5391.64,6350.91,2.0,5671.5,+₹279.86 / +4.93%,+₹679.41 / +11.98%,Active After Trigger,,,,,12,Top 3 Swing scanner pick
+2026-11-29,Swing,3,Highest Priority,SBILIFE,BUY,92,1860.11,1766.53,2047.28,2.0,1775.4,+₹8.87 / +0.50%,+₹271.88 / +15.31%,Stop Hit First,Stop,2026-12-09,Loss,-1,12,Top 3 Swing scanner pick
+2026-11-28,Swing,1,Highest Priority,ABCAPITAL,BUY,94,418.44,401.15,453.0,2.0,407.4,+₹6.25 / +1.53%,+₹45.60 / +11.19%,Active After Trigger,,,,,13,Top 3 Swing scanner pick
+2026-11-28,Swing,2,Highest Priority,INDIGO,BUY,94,5711.4,5391.64,6350.91,2.0,5671.5,+₹279.86 / +4.93%,+₹679.41 / +11.98%,Active After Trigger,,,,,13,Top 3 Swing scanner pick
+2026-11-28,Swing,3,Highest Priority,SBILIFE,BUY,92,1860.11,1766.53,2047.28,2.0,1775.4,+₹8.87 / +0.50%,+₹271.88 / +15.31%,Stop Hit First,Stop,2026-12-09,Loss,-1,13,Top 3 Swing scanner pick
+2026-11-28,Swing,1,Highest Priority,AUROPHARMA,BUY,94,1855.7,1773.58,2019.96,2.0,1895.4,+₹121.82 / +6.43%,+₹124.56 / +6.57%,Active After Trigger,,,,,13,Top 3 Swing scanner pick
+2026-11-28,Swing,2,Highest Priority,BAJFINANCE,BUY,94,1127.6,1074.51,1233.79,2.0,1075.5,+₹0.99 / +0.09%,+₹158.29 / +14.72%,Pending Trigger,,,,,13,Top 3 Swing scanner pick
+2026-11-28,Swing,3,Highest Priority,HDFCLIFE,BUY,94,610.12,565.81,698.74,2.0,579.35,+₹13.54 / +2.34%,+₹119.39 / +20.61%,Pending Trigger,,,,,13,Top 3 Swing scanner pick
+2026-11-27,Swing,1,Highest Priority,ABCAPITAL,BUY,94,418.44,401.15,453.0,2.0,407.4,+₹6.25 / +1.53%,+₹45.60 / +11.19%,Active After Trigger,,,,,14,Top 3 Swing scanner pick
+2026-11-27,Intraday,1,Highest Priority,MUTHOOTFIN,BUY,94,2638.47,2570.41,2774.59,2.0,2485.1,-₹85.31 / -3.43%,+₹289.49 / +11.65%,Stop Hit First,Stop,2026-11-30,Loss,-1,14,Top 3 Intraday scanner pick
+2026-11-27,Swing,1,Highest Priority,ABB,BUY,94,7052.08,6727.79,7700.65,2.0,7404.0,+₹676.21 / +9.13%,+₹296.65 / +4.01%,Active After Trigger,,,,,14,Top 3 Swing scanner pick
+2026-11-27,Swing,2,Highest Priority,GAIL,BUY,94,189.13,184.03,199.32,2.0,200.88,+₹16.85 / +8.39%,-₹1.56 / -0.78%,Target Hit First,Target,2026-12-08,Win,2.0,14,Top 3 Swing scanner pick
+2026-11-27,Swing,3,Highest Priority,HDFCLIFE,BUY,94,610.32,565.82,699.31,2.0,579.35,+₹13.53 / +2.34%,+₹119.96 / +20.71%,Pending Trigger,,,,,14,Top 3 Swing scanner pick
+2026-11-26,Swing,1,Highest Priority,BAJFINANCE,BUY,94,1127.6,1074.51,1233.79,2.0,1075.5,+₹0.99 / +0.09%,+₹158.29 / +14.72%,Pending Trigger,,,,,15,Top 3 Swing scanner pick
+2026-11-26,Swing,2,Highest Priority,HDFCLIFE,BUY,94,610.12,565.81,698.74,2.0,579.35,+₹13.54 / +2.34%,+₹119.39 / +20.61%,Pending Trigger,,,,,15,Top 3 Swing scanner pick
+2026-11-26,Swing,3,Highest Priority,INDIGO,BUY,94,5711.4,5392.69,6348.82,2.0,5671.5,+₹278.81 / +4.92%,+₹677.32 / +11.94%,Active After Trigger,,,,,15,Top 3 Swing scanner pick
+2026-11-26,Swing,1,Highest Priority,HDFCLIFE,BUY,90,610.12,565.85,698.66,2.0,579.35,+₹13.50 / +2.33%,+₹119.31 / +20.59%,Pending Trigger,,,,,15,Top 3 Swing scanner pick
+2026-11-26,Swing,1,Highest Priority,BHARTIARTL,BUY,92,2177.25,2065.89,2399.96,2.0,2010.6,-₹55.29 / -2.75%,+₹389.36 / +19.37%,Pending Trigger,,,,,15,Top 3 Swing scanner pick
+2026-11-26,Swing,2,Highest Priority,DIXON,BUY,92,13547.04,12568.36,15504.39,2.0,12480.0,-₹88.36 / -0.71%,+₹3024.39 / +24.23%,Stop Hit First,Stop,2026-12-10,Loss,-1,15,Top 3 Swing scanner pick
+2026-11-26,Swing,3,Highest Priority,TVSMOTOR,BUY,92,4634.15,4348.68,5205.1,2.0,4356.0,+₹7.32 / +0.17%,+₹849.10 / +19.49%,Pending Trigger,,,,,15,Top 3 Swing scanner pick
+2026-11-26,Intraday,1,Highest Priority,RECLTD,BUY,94,299.6,295.68,307.44,2.0,288.35,-₹7.33 / -2.54%,+₹19.09 / +6.62%,Stop Hit First,Stop,2026-11-27,Loss,-1,15,Top 3 Intraday scanner pick
+2026-11-26,Intraday,2,Highest Priority,TATACONSUM,BUY,94,1188.17,1164.45,1235.61,2.0,1146.6,-₹17.85 / -1.56%,+₹89.01 / +7.76%,Pending Trigger,,,,,15,Top 3 Intraday scanner pick
+2026-11-25,Swing,1,Highest Priority,ADANIPORTS,BUY,94,1948.79,1870.3,2105.77,2.0,1878.8,+₹8.50 / +0.45%,+₹226.97 / +12.08%,Pending Trigger,,,,,16,Top 3 Swing scanner pick
+2026-11-25,Swing,2,Highest Priority,DRREDDY,BUY,94,1411.12,1365.96,1501.43,2.0,1409.4,+₹43.44 / +3.08%,+₹92.03 / +6.53%,Active After Trigger,,,,,16,Top 3 Swing scanner pick
+2026-11-25,Swing,3,Highest Priority,GAIL,BUY,94,189.13,183.65,200.08,2.0,200.88,+₹17.23 / +8.58%,-₹0.80 / -0.40%,Target Hit First,Target,2026-12-08,Win,2.0,16,Top 3 Swing scanner pick
+2026-11-25,Intraday,1,Highest Priority,RECLTD,BUY,94,299.6,295.68,307.44,2.0,288.35,-₹7.33 / -2.54%,+₹19.09 / +6.62%,Stop Hit First,Stop,2026-11-27,Loss,-1,16,Top 3 Intraday scanner pick
+2026-11-25,Intraday,2,Highest Priority,TATACONSUM,BUY,94,1188.17,1164.45,1235.61,2.0,1146.6,-₹17.85 / -1.56%,+₹89.01 / +7.76%,Pending Trigger,,,,,16,Top 3 Intraday scanner pick
+2026-11-25,Intraday,1,Highest Priority,AUBANK,BUY,94,1008.56,978.59,1068.51,2.0,955.0,-₹23.59 / -2.47%,+₹113.51 / +11.89%,Stop Hit First,Stop,2026-11-27,Loss,-1,16,Top 3 Intraday scanner pick
+2026-11-25,Intraday,2,Highest Priority,JSWSTEEL,SELL,94,1298.5,1318.3,1258.89,2.0,1303.4,+₹14.90 / +1.14%,+₹44.51 / +3.41%,Stop Hit First,Stop,2026-11-27,Loss,-1,16,Top 3 Intraday scanner pick
+2026-11-25,Intraday,3,Highest Priority,LT,SELL,94,4119.84,4169.19,4021.15,2.0,4124.9,+₹44.29 / +1.07%,+₹103.75 / +2.52%,Stop Hit First,Stop,2026-11-30,Loss,-1,16,Top 3 Intraday scanner pick
+2026-11-25,Swing,1,Highest Priority,BHARTIARTL,BUY,92,2177.25,2065.89,2399.96,2.0,2010.6,-₹55.29 / -2.75%,+₹389.36 / +19.37%,Pending Trigger,,,,,16,Top 3 Swing scanner pick
+2026-11-25,Swing,2,Highest Priority,DIXON,BUY,92,13547.04,12568.36,15504.39,2.0,12480.0,-₹88.36 / -0.71%,+₹3024.39 / +24.23%,Stop Hit First,Stop,2026-12-10,Loss,-1,16,Top 3 Swing scanner pick
+2026-11-25,Swing,3,Highest Priority,TVSMOTOR,BUY,92,4634.15,4348.68,5205.1,2.0,4356.0,+₹7.32 / +0.17%,+₹849.10 / +19.49%,Stop Hit First,Stop,2026-12-01,Loss,-1,16,Top 3 Swing scanner pick
+2026-11-24,Swing,1,Highest Priority,BHARTIARTL,BUY,92,2177.25,2065.89,2399.96,2.0,2010.6,-₹55.29 / -2.75%,+₹389.36 / +19.37%,Pending Trigger,,,,,17,Top 3 Swing scanner pick
+2026-11-24,Swing,2,Highest Priority,DIXON,BUY,92,13547.04,12568.36,15504.39,2.0,12480.0,-₹88.36 / -0.71%,+₹3024.39 / +24.23%,Stop Hit First,Stop,2026-12-10,Loss,-1,17,Top 3 Swing scanner pick
+2026-11-24,Swing,3,Highest Priority,TVSMOTOR,BUY,92,4634.15,4348.68,5205.1,2.0,4356.0,+₹7.32 / +0.17%,+₹849.10 / +19.49%,Stop Hit First,Stop,2026-12-01,Loss,-1,17,Top 3 Swing scanner pick
+2026-11-23,Swing,1,Highest Priority,DIXON,BUY,92,13547.04,12568.36,15504.39,2.0,12480.0,-₹88.36 / -0.71%,+₹3024.39 / +24.23%,Stop Hit First,Stop,2026-12-10,Loss,-1,18,Top 3 Swing scanner pick
+2026-11-23,Swing,2,Highest Priority,TVSMOTOR,BUY,92,4634.15,4348.68,5205.1,2.0,4356.0,+₹7.32 / +0.17%,+₹849.10 / +19.49%,Stop Hit First,Stop,2026-12-01,Loss,-1,18,Top 3 Swing scanner pick
+2026-11-23,Swing,3,Highest Priority,ABCAPITAL,BUY,90,427.95,394.17,495.52,2.0,407.4,+₹13.23 / +3.25%,+₹88.12 / +21.63%,Pending Trigger,,,,,18,Top 3 Swing scanner pick
+2026-11-21,Swing,1,Highest Priority,TVSMOTOR,BUY,94,4610.6,4341.89,5148.03,2.0,4356.0,+₹14.11 / +0.32%,+₹792.03 / +18.18%,Stop Hit First,Stop,2026-12-01,Loss,-1,20,Top 3 Swing scanner pick
+2026-11-20,Swing,1,Highest Priority,LUPIN,SELL,94,1942.31,2067.17,1692.58,2.0,2098.3,-₹31.13 / -1.48%,+₹405.72 / +19.34%,Pending Trigger,,,,,21,Top 3 Swing scanner pick
+2026-11-19,Swing,1,Highest Priority,TVSMOTOR,BUY,94,4610.6,4341.89,5148.03,2.0,4356.0,+₹14.11 / +0.32%,+₹792.03 / +18.18%,Stop Hit First,Stop,2026-12-01,Loss,-1,22,Top 3 Swing scanner pick
+2026-11-19,Swing,1,Highest Priority,LUPIN,SELL,94,1942.31,2067.17,1692.58,2.0,2098.3,-₹31.13 / -1.48%,+₹405.72 / +19.34%,Pending Trigger,,,,,22,Top 3 Swing scanner pick
+2026-11-19,Swing,1,Highest Priority,JINDALSTEL,BUY,94,1143.68,1107.42,1216.22,2.0,1099.7,-₹7.72 / -0.70%,+₹116.52 / +10.60%,Ambiguous Entry Candle,Entry/exit same candle,2026-11-25,Ambiguous,,22,Top 3 Swing scanner pick
+2026-11-19,Swing,2,Highest Priority,JSWSTEEL,BUY,92,1341.08,1303.54,1416.16,2.0,1303.4,-₹0.14 / -0.01%,+₹112.76 / +8.65%,Stop Hit First,Stop,2026-12-03,Loss,-1,22,Top 3 Swing scanner pick
+2026-11-19,Swing,3,Highest Priority,BHARTIARTL,BUY,90,2170.63,2035.8,2440.3,2.0,2010.6,-₹25.20 / -1.25%,+₹429.70 / +21.37%,Stop Hit First,Stop,2026-12-03,Loss,-1,22,Top 3 Swing scanner pick
+2026-11-18,Swing,2,Highest Priority,BHARTIARTL,BUY,90,2170.63,2035.8,2440.3,2.0,2010.6,-₹25.20 / -1.25%,+₹429.70 / +21.37%,Stop Hit First,Stop,2026-12-03,Loss,-1,23,Top 3 Swing scanner pick
+2026-11-18,Swing,1,Highest Priority,JSWSTEEL,BUY,94,1351.5,1311.13,1432.23,2.0,1303.4,-₹7.73 / -0.59%,+₹128.83 / +9.88%,Stop Hit First,Stop,2026-12-03,Loss,-1,23,Top 3 Swing scanner pick
+2026-11-18,Intraday,1,Highest Priority,APLAPOLLO,SELL,94,2184.12,2216.95,2118.47,2.0,1611.2,+₹605.75 / +37.60%,-₹507.27 / -31.48%,Ambiguous Entry Candle,Entry/exit same candle,2026-11-20,Ambiguous,,23,Top 3 Intraday scanner pick
+2026-11-18,Intraday,2,Highest Priority,GRASIM,SELL,94,3048.69,3083.44,2979.18,2.0,3158.8,-₹75.36 / -2.39%,+₹179.62 / +5.69%,Stop Hit First,Stop,2026-12-07,Loss,-1,23,Top 3 Intraday scanner pick
+2026-11-17,Swing,1,Highest Priority,BHARTIARTL,BUY,90,2170.63,2035.8,2440.3,2.0,2010.6,-₹25.20 / -1.25%,+₹429.70 / +21.37%,Stop Hit First,Stop,2026-12-03,Loss,-1,24,Top 3 Swing scanner pick
+2026-11-17,Intraday,1,Highest Priority,APLAPOLLO,SELL,94,2184.12,2216.95,2118.47,2.0,1611.2,+₹605.75 / +37.60%,-₹507.27 / -31.48%,Ambiguous Entry Candle,Entry/exit same candle,2026-11-20,Ambiguous,,24,Top 3 Intraday scanner pick
+2026-11-17,Intraday,2,Highest Priority,GRASIM,SELL,94,3048.69,3083.44,2979.18,2.0,3158.8,-₹75.36 / -2.39%,+₹179.62 / +5.69%,Stop Hit First,Stop,2026-12-07,Loss,-1,24,Top 3 Intraday scanner pick
+2026-11-17,Swing,1,Highest Priority,JSWSTEEL,BUY,94,1351.5,1311.13,1432.23,2.0,1303.4,-₹7.73 / -0.59%,+₹128.83 / +9.88%,Stop Hit First,Stop,2026-12-03,Loss,-1,24,Top 3 Swing scanner pick
+2026-11-16,Swing,1,Highest Priority,JSWSTEEL,BUY,94,1351.5,1311.13,1432.23,2.0,1303.4,-₹7.73 / -0.59%,+₹128.83 / +9.88%,Stop Hit First,Stop,2026-12-03,Loss,-1,25,Top 3 Swing scanner pick
+2026-11-13,Swing,1,Highest Priority,WIPRO,BUY,92,202.4,190.28,226.65,2.0,198.01,+₹7.73 / +3.90%,+₹28.64 / +14.46%,Active After Trigger,,,,,28,Top 3 Swing scanner pick
 2026-11-12,Swing,1,Highest Priority,BAJAJ-AUTO,BUY,94,11000.96,10212.82,12577.23,2.0,10250.0,+₹37.18 / +0.36%,+₹2327.23 / +22.70%,Stop Hit First,Stop,2026-12-01,Loss,-1.0,28,Top 3 Swing scanner pick
 2026-11-12,Swing,2,Highest Priority,EICHERMOT,BUY,94,7676.82,7112.7,8805.07,2.0,8246.0,+₹1133.30 / +13.74%,+₹559.07 / +6.78%,Active After Trigger,,,,,28,Top 3 Swing scanner pick
 2026-11-12,Swing,3,Highest Priority,HCLTECH,BUY,94,1434.86,1380.2,1544.19,2.0,1555.0,+₹174.80 / +11.24%,-₹10.81 / -0.70%,Stop Hit First,Stop,2026-12-03,Loss,-1.0,28,Top 3 Swing scanner pick
